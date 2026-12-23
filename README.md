@@ -54,8 +54,9 @@ Display the original image, grayscale image, blurred image, edge image and final
 ## Program:
 
 ### Developed By
-### Tamil pavalan M
-### 212223110058
+### Name : Sasinthara S
+
+### Register Number : 212223110045
 
 ```
 import cv2
